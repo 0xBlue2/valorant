@@ -25,6 +25,6 @@ SQLite-3.54 valorant.sqlite-> SELECT Map, COUNT(*) as Total, COUNT(*) * 1.0 /SUM
 ![terminal gif of the above commands](/vhs/sqlite.gif)
 
 ### Insights
-In the game _Valorant,_ different playable characters are often better at different roles. For example, "Duelists" are usually best for winning direct fights. In the pro matches examined, these characters had the highest average ACS (a measure of how your fights went).
+In the game _Valorant,_ different playable characters are often better at different roles. For example, "Duelists" are usually best for winning direct fights. In the pro matches examined, these characters had the highest average ACS (a measure of how well your fights went).
 
 ![the duelist characters - raze, reyna, jett, phoenix, and yoru - had the highest combat scores](/images/Valorant_Graphic.png)
